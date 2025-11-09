@@ -1,2 +1,2 @@
-# Mrpcpicture
+# Mrpcpictures
 Termux 
